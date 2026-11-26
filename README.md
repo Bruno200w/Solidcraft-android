@@ -1,1 +1,0 @@
-# Solidcraft-android
